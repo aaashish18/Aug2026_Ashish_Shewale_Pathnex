@@ -1,0 +1,19 @@
+**Daily Update**
+
+* Watched 2 hours of the training session video.
+* Practiced essential Linux commands used in day-to-day DevOps and server administration tasks.
+* Worked with commands including:
+
+  * `pwd`, `ls`, `ll`, `ls -a`
+  * `cd`, `mkdir`, `touch`
+  * `cp`, `mv`, `rm`
+  * `cat`, `less`, `head`, `tail`
+  * `vim`, `nano`
+  * `grep`, `find`, `locate`
+  * `chmod`, `chown`
+  * `ps`, `top`, `df -h`, `du -sh`, `free -m`
+  * `systemctl`, `journalctl`
+  * `ping`, `curl`, `wget`, `ssh`
+* Learned how these commands are used for server administration, monitoring, troubleshooting, deployment, log analysis, and basic system management in production environments.
+* Watched YouTube videos to strengthen Linux and DevOps concepts.
+

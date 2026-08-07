@@ -1,0 +1,9 @@
+**Daily Update**
+
+* Joined the morning training session and actively followed the topics covered.
+* Practiced Linux commands discussed during the session, including file and directory management, navigation, permissions, and basic system administration.
+* Reinforced DevOps fundamentals by practicing commonly used commands such as `pwd`, `ls`, `cd`, `mkdir`, `touch`, `cp`, `mv`, `rm`, `cat`, `grep`, `find`, `chmod`, and `ssh`.
+* Watched YouTube videos to gain a better understanding of Linux and DevOps concepts and shared comments/feedback on the learning content.
+* Reviewed the day's topics and revised the commands to improve retention and hands-on skills.
+* Joined the evening training session and continued learning with practical demonstrations and discussions.
+

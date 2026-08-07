@@ -1,0 +1,11 @@
+**Daily Update**
+
+* Joined the morning training session and actively followed the topics covered.
+* Practiced Linux commands covered during the session, including file and directory management commands.
+* Practiced several process management commands such as `ps`, `top`, `kill`, `pkill`, `pgrep`, `jobs`, `bg`, `fg`, and `systemctl`.
+* Gained hands-on experience using commands like `ps -ef` to list running processes, `top` to monitor CPU and memory usage, `pgrep` to find process IDs, and `kill`, `pkill`, and `systemctl` to stop, restart, and manage services during troubleshooting.
+* Revised Linux process management concepts and practiced monitoring system resources and background processes.
+* Watched a Bash scripting tutorial on YouTube to improve shell scripting knowledge and commented on the video.
+* Reviewed the day's topics and practiced the commands to improve accuracy and confidence in using the Linux terminal.
+* Joined the evening training session and continued learning through practical demonstrations and discussions.
+

@@ -1,0 +1,4 @@
+Daily Update:
+- Watched 2 hours of the training session video.
+- Created and configured an AWS account.
+- Installed and configured Git.

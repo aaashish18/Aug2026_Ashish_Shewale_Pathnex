@@ -1,0 +1,10 @@
+**Daily Update**
+
+* Joined the morning training session and completed the topics covered.
+* Practiced Linux commands covered during the session, including file and directory management commands.
+* Practiced file and permission-related commands such as `chmod`, `chown`, `ls -l`, `touch`, `cp`, `mv`, and `rm`.
+* Revised basic Linux concepts and gained hands-on experience with command-line operations.
+* Watched YouTube videos to strengthen my understanding of Linux and DevOps concepts and shared comments/feedback on the learning content.
+* Reviewed the day's learning and practiced the commands to improve speed and accuracy.
+* Joined the evening training session and continued learning through practical demonstrations and discussions.
+
