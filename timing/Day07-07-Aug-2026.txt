@@ -1,0 +1,10 @@
+### Today’s Learning & Activities
+
+* Joined the morning session.
+* Explored various AWS services and their use cases.
+* Watched a Bash scripting video on YouTube and shared a comment.
+* Pushed code to GitHub.
+* Joined the evening class and continued learning.
+
+Overall, it was a productive day focused on strengthening my **AWS, Bash scripting, GitHub, and DevOps skills**. 🚀
+
