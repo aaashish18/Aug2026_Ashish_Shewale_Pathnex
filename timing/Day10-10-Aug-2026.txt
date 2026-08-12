@@ -1,0 +1,13 @@
+ ### Daily Activity Update
+
+* Joined the morning session and watched the session video to understand the concepts covered.
+* Explored and learned about various AWS services, including **Amazon Redshift, AWS Batch, AWS Glue, AWS CodeBuild, and AWS CodeDeploy**.
+* Gained an understanding of the purpose, key features, and use cases of these services, especially in **data analytics, data processing, and CI/CD automation**.
+* Watched relevant YouTube videos to strengthen my understanding of the AWS services and practical use cases.
+* Commented on the YouTube/session content as part of the learning activity.
+* Practiced and revised the concepts discussed during the sessions.
+* Completed the required work and pushed the updated code/files to **GitHub**.
+* Reviewed the GitHub changes to ensure the files and commits were properly pushed.
+* Joined the evening class and participated in the session.
+* Took notes and continued building my understanding of **AWS, DevOps, and cloud automation concepts**.
+
