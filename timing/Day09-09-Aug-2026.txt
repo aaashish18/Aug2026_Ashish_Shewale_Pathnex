@@ -1,0 +1,13 @@
+### Daily Activity Update
+
+* Joined the morning session and watched the recorded video for better understanding of the topics covered.
+* Explored and learned about various AWS services, including **AWS Shield, AWS WAF, GuardDuty, Inspector, RDS, Aurora, and DynamoDB**.
+* Understood the basic purpose, use cases, and differences between the AWS security and database services.
+* Watched relevant YouTube videos to strengthen my understanding of AWS concepts and commented on the session/video.
+* Practiced and revised the concepts covered during the sessions.
+* Completed the required practice work and pushed the updated code/files to **GitHub**.
+* Reviewed the GitHub repository, branches, commits, and push workflow to ensure the changes were properly uploaded.
+* Joined the evening class and participated in the session.
+* Took notes and clarified my understanding of the topics discussed during the sessions.
+* Continued exploring AWS and cloud-related concepts to build a stronger foundation for upcoming topics.
+

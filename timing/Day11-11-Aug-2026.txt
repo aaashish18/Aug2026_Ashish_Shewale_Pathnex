@@ -1,0 +1,15 @@
+### Daily Activity Update
+
+* Joined the morning session and watched the session video to understand the topics covered.
+* Explored **Docker basics** and learned about containerization and why Docker is used in application development and deployment.
+* Learned the difference between **Docker images and containers**, and understood how containers run applications in isolated environments.
+* Explored basic Docker concepts such as **Dockerfile, Docker Engine, Docker Hub, images, containers, and ports**.
+* Practiced basic Docker commands such as `docker pull`, `docker build`, `docker run`, `docker ps`, `docker images`, and `docker stop`.
+* Understood how a **Dockerfile** is used to create an image and how containers are created from Docker images.
+* Watched relevant YouTube videos to strengthen my understanding of Docker and its practical use cases.
+* Commented on the YouTube/session content as part of the learning activity.
+* Practiced and revised the Docker concepts covered during the session.
+* Completed the required practice work and pushed the updated code/files to **GitHub**.
+* Joined the evening class and participated in the session.
+* Continued building my understanding of **Docker, containers, and DevOps practices**.
+
