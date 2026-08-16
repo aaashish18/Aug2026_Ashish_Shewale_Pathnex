@@ -1,0 +1,9 @@
+* Joined the morning session and attended the Kubernetes learning video.
+* Explored Kubernetes architecture and learned about key concepts such as Services, Namespaces, Storage, and the Scheduler.
+* Gained a better understanding of how these components work together within a Kubernetes cluster.
+* Watched relevant Kubernetes videos on YouTube to strengthen my understanding and commented on the session video.
+* Practiced Git and pushed the completed code to GitHub.
+* Reviewed the topics covered during the morning session and clarified the concepts through additional learning.
+* Joined the evening class and continued exploring Kubernetes concepts and practical use cases.
+* Looking forward to gaining more hands-on experience with Kubernetes and improving my understanding of container orchestration.
+

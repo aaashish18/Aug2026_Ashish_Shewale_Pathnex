@@ -1,0 +1,10 @@
+Joined the morning Kubernetes session.
+Explored Kubernetes concepts and its overall architecture.
+Learned about the different Kubernetes components and how they interact within a cluster.
+Watched relevant Kubernetes YouTube videos to strengthen my understanding.
+Commented on the learning video and shared my key takeaways.
+Practiced Git and pushed the completed code to GitHub.
+Reviewed and organized the work completed during the session.
+Joined the evening class and continued learning Kubernetes concepts.
+Revised the topics covered during both sessions for better understanding.
+Looking forward to gaining more hands-on experience with Pods, Nodes, Deployments, Services, and other Kubernetes concepts.
