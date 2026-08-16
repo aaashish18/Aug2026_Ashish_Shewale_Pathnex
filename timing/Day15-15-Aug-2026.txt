@@ -1,0 +1,18 @@
+- Explored Linux administration and learned key concepts such as process management, bash scripting, and task automation using Cron jobs.
+
+- Practiced version control using Git, handled real-world scenarios like branching and merge conflicts, and regularly pushed the completed code to GitHub.
+
+- Gained a solid understanding of AWS Cloud architecture, working hands-on with EC2 instances, VPC networking, IAM policies, and secure access via Session Manager.
+
+- Explored Infrastructure as Code (IaC) and successfully automated the provisioning of an AWS EKS cluster and node groups using Terraform.
+Explored Kubernetes architecture in depth, learning about key components such as Deployments, StatefulSets, Services, Namespaces, and Persistent Storage.
+
+- Gained a better understanding of how Pod scheduling and node maintenance work together within a Kubernetes cluster using Taints, Tolerations, Cordon, Drain, and Pod Disruption Budgets (PDB).
+
+- Watched relevant DevOps and Kubernetes videos on YouTube to strengthen my understanding and consistently commented my technical takeaways on the session videos.
+
+- Reviewed the topics covered during the morning sessions and clarified the concepts by practically troubleshooting real-time cluster errors like CrashLoopBackOff and IAM Roles for Service Accounts (IRSA).
+
+- Joined the evening classes daily to revise the core concepts, present my daily learnings, and discuss practical use cases with peers.
+
+- Looking forward to gaining more hands-on experience with CI/CD pipelines, Helm, and ArgoCD, and further improving my overall understanding of DevOps automation.

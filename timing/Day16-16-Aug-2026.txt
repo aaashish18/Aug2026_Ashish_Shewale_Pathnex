@@ -1,0 +1,9 @@
+* Explored Infrastructure as Code (IaC) and successfully automated the provisioning of an AWS EKS cluster and Node Groups using Terraform, managing resource dependencies using `depends_on`.
+* Gained a better understanding of secure cluster authentication by setting up a Jump Server, configuring AWS IAM credentials, and updating the `kubeconfig` file.
+* Practiced deploying a three-tier application using Kubernetes Deployments for the frontend/backend and StatefulSets for the database.
+* Reviewed the topics covered during the morning session and clarified the concepts by practically troubleshooting real-time pod failures like `CrashLoopBackOff` using `kubectl describe`, `kubectl logs`, and `kubectl get events`.
+* Explored Kubernetes storage architecture in depth, working with Persistent Volume Claims (PVC) and StorageClasses (GP3), and resolved EBS CSI driver access issues using IAM Roles for Service Accounts (IRSA).
+* Watched relevant Kubernetes videos on YouTube to strengthen my understanding of network traffic routing via Ingress controllers, ALB (Layer 7), and NLB (Layer 4), and commented on the session video.
+* Practiced Git version control and pushed the updated Terraform and Kubernetes YAML manifests to GitHub.
+* Joined the evening class and continued exploring Kubernetes concepts and practical use cases with peers.
+* Looking forward to gaining more hands-on experience with package managers like Helm and continuous deployment tools like ArgoCD.

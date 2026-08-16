@@ -1,0 +1,8 @@
+oined the morning session and attended the Kubernetes learning video.
+Explored Kubernetes concepts and its architecture in detail.
+Configured and explored Kubernetes on AWS Cloud to understand its practical implementation.
+Watched relevant Kubernetes videos on YouTube to strengthen my understanding and commented on the session video.
+Practiced Git and pushed the completed code to GitHub.
+Reviewed the concepts covered during the morning session.
+Joined the evening class and continued learning Kubernetes-related topics.
+Worked on improving my understanding of Kubernetes architecture and its real-world usage.
