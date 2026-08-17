@@ -1,0 +1,7 @@
+* The morning session was not conducted today, so I used the time to revise Linux, Git, AWS, and Kubernetes concepts.
+* Reviewed important commands, concepts, and practical topics to strengthen my understanding.
+* Attended the evening class and continued learning the scheduled topics.
+* Practiced Git and pushed the completed code to GitHub.
+* Prepared and shared my introduction video with the team on Telegram.
+* Reviewed the day’s learning and continued working on improving my technical skills.
+
