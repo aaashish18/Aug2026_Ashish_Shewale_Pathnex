@@ -1,0 +1,10 @@
+* Watched Helm and Kubernetes-related videos to strengthen my understanding of container orchestration.
+* Learned the fundamentals of Helm and gained a clearer understanding of Helm concepts, charts, releases, and package management in Kubernetes.
+* Practiced Kubernetes by creating and configuring a cluster manually to understand the setup and components involved.
+* Also practiced creating a Kubernetes cluster using Terraform to understand infrastructure automation and provisioning.
+* Compared the manual and Terraform-based approaches to better understand the benefits of automation.
+* Created and recorded my introduction video as part of the team activity.
+* Attended the evening class and continued learning Kubernetes and related DevOps concepts.
+* Practiced Git and pushed the completed code and configuration files to GitHub.
+* Reviewed the concepts covered during the day and worked on improving my practical understanding of Kubernetes, Helm, and infrastructure automation.
+
