@@ -1,0 +1,9 @@
+* Went through the Argo CD and Kubernetes videos from today’s session to understand the concepts and their practical usage.
+* Learned how Argo CD helps with GitOps and continuous deployment of applications on Kubernetes.
+* Worked on Kubernetes using Helm, Terraform, and Argo CD to gain hands-on experience with deployment and infrastructure automation.
+* Practiced deploying and managing Kubernetes resources using Helm and explored how Terraform can be used for infrastructure provisioning.
+* Attended the evening class and continued learning the scheduled topics.
+* Shared my introduction video with the team as part of the learning activity.
+* Practiced Git and pushed the completed code and configuration files to GitHub.
+* Reviewed the concepts covered during the day and strengthened my understanding of Kubernetes, Helm, Terraform, and Argo CD.
+
