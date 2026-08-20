@@ -1,0 +1,9 @@
+1. Went through the Terraform session and focused on understanding the core concepts and their practical usage.
+2. Worked on Kubernetes using Helm, Terraform, and Argo CD to gain hands-on experience with deployment and infrastructure automation.
+3. Practiced deploying and managing Kubernetes resources using Helm and explored how Terraform can be used for infrastructure provisioning.
+4. Explored the integration of Terraform with Kubernetes to better understand automated infrastructure management.
+5. Attended the evening class and continued learning the scheduled topics.
+6. Shared my introduction video with the team as part of the learning activity.
+7. Practiced Git and pushed the completed code and configuration files to GitHub.
+8. Reviewed the concepts covered during the day and strengthened my understanding of Terraform, Kubernetes, Helm, and Argo CD.
+
