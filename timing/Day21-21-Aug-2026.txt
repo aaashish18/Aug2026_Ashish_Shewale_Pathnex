@@ -1,0 +1,15 @@
+1. Went through the Terraform session and focused on understanding its core concepts and practical usage.
+2. Created a Kubernetes cluster using Terraform and gained hands-on experience with infrastructure provisioning.
+3. Connected to the Kubernetes cluster through a jump host and practiced accessing and managing the cluster securely.
+4. Learned about Terraform state management, including Local State and remote state using an S3 backend.
+5. Explored Git security and best practices for managing Terraform configuration and state files.
+6. Learned about state locking using DynamoDB and S3-based locking to prevent conflicts during Terraform operations.
+7. Practiced the `terraform force-unlock` command and understood when it can be used to recover from a locked state.
+8. Explored `terraform import` for bringing existing infrastructure resources under Terraform management.
+9. Understood the difference between Terraform Resources and Data Sources and their practical use cases.
+10. Learned about the `depends_on` meta-argument and how it can be used to control resource dependencies.
+11. Attended the evening class and continued learning the scheduled topics.
+12. Shared my introduction video with the team as part of the learning activity.
+13. Practiced Git and pushed the completed code and configuration files to GitHub.
+14. Reviewed the concepts covered during the day and strengthened my understanding of Terraform, Kubernetes, Helm, and infrastructure automation.
+
