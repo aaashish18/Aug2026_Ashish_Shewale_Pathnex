@@ -1,0 +1,11 @@
+1. Attended the CI/CD Day 1 session and learned the fundamentals of Continuous Integration and Continuous Delivery/Deployment.
+2. Understood the key difference between Continuous Delivery, where production deployment requires manual approval, and Continuous Deployment, where the process is fully automated.
+3. Explored Jenkins and learned how it is used to automate build, test, and deployment processes.
+4. Practiced troubleshooting Jenkins pipelines and learned how to use Console Output to identify and resolve errors.
+5. Worked with Jenkins plugins, including Declarative Pipeline and Git plugins, and understood their importance for pipeline execution.
+6. Gained practical exposure to setting up and troubleshooting Jenkins-based CI/CD pipelines.
+7. Attended the evening class and continued learning the scheduled CI/CD topics.
+8. Practiced Git and pushed the completed code and configuration files to GitHub.
+9. Reviewed the session concepts and gained a better understanding of how Ansible and Jenkins can work together in a DevOps workflow.
+10. Looking forward to exploring more advanced Jenkins pipeline concepts and CI/CD automation in the upcoming sessions.
+
