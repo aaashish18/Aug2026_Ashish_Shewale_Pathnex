@@ -1,0 +1,11 @@
+1. Today, we shifted our focus from infrastructure provisioning to application lifecycle management, with a focus on CI/CD pipelines using Jenkins.
+2. Explored the fundamentals of CI/CD and understood how automation helps streamline the software development and deployment process.
+3. Learned the difference between Continuous Delivery, which involves manual approval before production deployment, and Continuous Deployment, where deployment is fully automated.
+4. Explored Jenkins and understood its role in automating build, testing, and deployment activities.
+5. Practiced troubleshooting Jenkins pipelines and used Console Output to identify and understand pipeline errors.
+6. Learned about Jenkins plugins, including Git and Declarative Pipeline plugins, and understood their importance in pipeline execution.
+7. Worked on integrating Git with Jenkins to understand how code changes can trigger and support automated CI/CD workflows.
+8. Attended the evening class and continued learning the scheduled CI/CD topics.
+9. Practiced Git and pushed the completed code and configuration files to GitHub.
+10. Reviewed the concepts covered during the session and strengthened my understanding of Jenkins, CI/CD, and application lifecycle management.
+
