@@ -1,0 +1,11 @@
+1. Attended today’s ELK Stack session and learned the fundamentals of centralized logging and log management.
+2. Explored the roles of Elasticsearch, Logstash, and Kibana and understood how these components work together as a logging stack.
+3. Learned how Logstash collects and processes logs, Elasticsearch stores and searches the data, and Kibana provides visualization and analysis.
+4. Understood the difference between logs and metrics, and how ELK complements monitoring tools such as Prometheus and Grafana.
+5. Explored how centralized logging helps with troubleshooting applications, identifying errors, and monitoring system activities.
+6. Gained practical exposure to the ELK workflow and its use in real-world DevOps environments.
+7. Attended the evening class and continued learning the scheduled CI/CD topics.
+8. Practiced Git and pushed the completed code and configuration files to GitHub.
+9. Reviewed the concepts covered during the session to strengthen my understanding of logging, monitoring, and CI/CD practices.
+10. Looking forward to exploring more advanced ELK concepts and hands-on implementation in the upcoming sessions.
+
