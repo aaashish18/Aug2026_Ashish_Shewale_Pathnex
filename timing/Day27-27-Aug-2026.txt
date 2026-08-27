@@ -1,0 +1,9 @@
+1. Attended today’s Kafka session and learned the fundamentals of Apache Kafka and event-driven architecture.
+2. Explored Kafka’s architecture and understood key concepts such as Producers, Consumers, Topics, Partitions, Brokers, and Consumer Groups.
+3. Learned how producers publish messages to Kafka topics and how consumers consume and process those messages.
+4. Understood the role of partitions in Kafka for scalability, parallel processing, and efficient message distribution.
+5. Explored how Kafka can be used for real-time data streaming and communication between distributed applications.
+6. Gained a better understanding of Kafka’s use cases in modern DevOps and microservices environments.
+7. Attended the evening class and continued learning the scheduled topics.
+8. Shared my introduction video with the team on Telegram as part of the learning activity.
+9. Practiced Git and pushed the completed code and configuration files to GitHub.
