@@ -1,0 +1,15 @@
+1. Attended today’s session and learned about SSL/TLS, HTTPS, and web server security.
+2. Understood the basics of SSL/TLS and how encryption helps protect data exchanged between clients and servers.
+3. Learned how HTTPS works and how SSL/TLS certificates help establish secure communication.
+4. Explored the process of securing a web server using SSL/TLS certificates.
+5. Understood the difference between HTTP and HTTPS and the importance of using secure communication in real-world applications.
+6. Learned about certificates, keys, and the role of the TLS handshake in establishing a secure connection.
+7. Explored how Nginx can be configured as a secure web server using SSL/TLS certificates.
+8. Practiced automating the Nginx setup and configuration using Terraform to understand infrastructure automation.
+9. Gained a better understanding of how Terraform can be used to provision and configure infrastructure efficiently.
+10. Gained a better understanding of how secure web communication helps protect sensitive information from unauthorized access.
+11. Shared what I learned from today’s session with the team.
+12. Attended the evening class and continued learning the scheduled topics.
+13. Practiced Git and pushed the completed code and configuration files to GitHub.
+14. Reviewed the concepts covered during the session to strengthen my understanding of SSL/TLS, HTTPS, Nginx, and Terraform.
+
