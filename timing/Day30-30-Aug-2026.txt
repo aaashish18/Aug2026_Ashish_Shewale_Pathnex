@@ -1,0 +1,11 @@
+1. Went through today’s DevSecOps session and gained a clearer understanding of core DevSecOps concepts.
+2. Learned how security can be integrated into CI/CD pipelines to identify and address vulnerabilities early in the development lifecycle.
+3. Explored SAST and DAST and understood the difference between static and dynamic application security testing.
+4. Learned about container security and the importance of securing container images and workloads throughout the deployment process.
+5. Explored compliance and how security and compliance checks can be integrated into CI/CD pipelines.
+6. Understood how DevSecOps brings development, operations, and security together to build a more secure and efficient delivery process.
+7. Shared my introduction video with the team.
+8. Practiced Git and pushed the completed code and configuration files to GitHub.
+9. Could not attend the evening class due to not feeling well.
+10. Reviewed the concepts covered during the session and strengthened my understanding of DevSecOps, SAST, DAST, container security, and security integration in CI/CD pipelines.
+
